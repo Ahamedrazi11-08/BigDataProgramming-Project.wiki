@@ -1,3 +1,5 @@
+[https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Big%20data%20Project%20Plan.pptx](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Big%20data%20Project%20Plan.pptx)
+
 we are working on
 
 1. hive mapreduce (module 1)
