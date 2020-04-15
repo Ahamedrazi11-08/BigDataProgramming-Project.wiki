@@ -1,16 +1,16 @@
 TEAM # 2
 
 TEAM LEADER
-NAME : BHAVAZ AKULA 
-ID : 16282638
+NAME : BHAVAZ AKULA,
+ID : 16282638,
 Class ID : 3
 
-Name: Ahamed Raziuddin
-Id: 16275183
+Name: Ahamed Raziuddin,
+Id: 16275183,
 Class id: 15
 
-Name : Dinesh Kumar Reddy Kusam
-ID : 16291692
+Name : Dinesh Kumar Reddy Kusam,
+ID : 16291692,
 Class Id : 9
 
 
