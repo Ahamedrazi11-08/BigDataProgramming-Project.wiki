@@ -13,6 +13,8 @@ Name : Dinesh Kumar Reddy Kusam,
 ID : 16291692,
 Class Id : 9
 
+Name: Acsenvil Alex
+Class id: 2
 
 * We want to check the run time of queries like ’like’ ,  ‘groupby’ ,’orderby’ , ‘count’ , ‘pattern-match’ , etc and help the users tell which one is best for which query and save their time from selecting which tool to be used.
 * I’m using the flight data set  called ‘data expo 09’
