@@ -17,6 +17,9 @@ Password : Ik0i0a6ti4aenguezei2Chie3Eupie0d
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/2.ITversity%20console.png)
 
 * I have runned the like query in Hive , Hive with Tez, SparkDataFrame , SparkSQL.
+Query : select * from df where Origin like "I%"
+
+* I have run these queries approximately around 100 times to get accurate average runtime value. Its difficult to take the screenshots of all the 100 executions so i have mentioned only few here.
 
 # Running queries in HIVE environment 
 
@@ -56,4 +59,9 @@ Password : Ik0i0a6ti4aenguezei2Chie3Eupie0d
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/16.%20spark%20submit%20op.png)
 
+References :
+ 
+You can view my work in [https://labs.itversity.com/user/lab](https://labs.itversity.com/user/lab) using my credentails mentioned above 
 
+My directory spark : cloudproj/spark
+my hive databse : cloud_flight_data
