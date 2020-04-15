@@ -1,7 +1,11 @@
+TEAM # 2
+
 TEAM LEADER
 NAME : BHAVAZ AKULA 
 ID : 16282638
 Class ID : 3
+
+
 
 
 * We want to check the run time of queries like ’like’ ,  ‘groupby’ ,’orderby’ , ‘count’ , ‘pattern-match’ , etc and help the users tell which one is best for which query and save their time from selecting which tool to be used.
