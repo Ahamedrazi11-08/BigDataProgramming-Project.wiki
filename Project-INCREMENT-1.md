@@ -4,17 +4,19 @@ TEAM LEADER
 NAME : BHAVAZ AKULA 
 ID : 16282638
 Class ID : 3
-
+Name: Ahamed Raziuddin
+Id: 16275183
+Class id: 15
 
 
 
 * We want to check the run time of queries like ’like’ ,  ‘groupby’ ,’orderby’ , ‘count’ , ‘pattern-match’ , etc and help the users tell which one is best for which query and save their time from selecting which tool to be used.
 * I’m using the flight data set  called ‘data expo 09’
-* I’m setting up hive, spark environment in ITversity labs 
+* I’m setting up a hive, spark environment in ITversity labs 
 CREDENTIALS :
-Username : apandit7
+Username: apandit7
 Password : Ik0i0a6ti4aenguezei2Chie3Eupie0d 
-* It has around 400 GB of ram and it just costed me just around 29$.
+* It has around 400 GB of ram and it just cost me just around 29$.
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/1.ITversity.png)
 
