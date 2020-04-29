@@ -1,4 +1,4 @@
-[https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Big%20data%20Project%20Plan.pptx](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Big%20data%20Project%20Plan.pptx)
+https://mailmissouri-my.sharepoint.com/:p:/g/personal/bacxf_mail_umkc_edu/EUIuKD8Urz5DrTxDaDPEIlsBPoDDaEFDtganeuQ97UFstA?e=GDIlAB
 
 we are working on
 
