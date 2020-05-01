@@ -1,62 +1,92 @@
+# AIM : Running queries in Itversity Cloud on different big data tools (HIve-MR, Hive-Tez,SparkSQL,SparkDF) and comparing the runtimes of the queries
+
 TEAM # 2
 
-TEAM LEADER NAME: BHAVAZ AKULA, ID: 16282638, Class ID : 3
+TEAM LEADER
+NAME : BHAVAZ AKULA,
+ID : 16282638,
+Class ID : 3
 
-Name: Ahamed Raziuddin, Id: 16275183, Class id: 15
+Name: Ahamed Raziuddin,
+Id: 16275183,
+Class id: 15
 
-Name: Dinesh Kumar Reddy Kusam, ID: 16291692, Class Id: 9
+Name : Dinesh Kumar Reddy Kusam,
+ID : 16291692,
+Class Id : 9
 
-Name: Acsenvil Alex Student Id: 2251438 Class id: 2
+Name: Acsenvil Alex
+Student Id: 2251438
+Class id: 2
 
-We want to check the run time of queries like ’like’ , ‘groupby’ ,’orderby’ , ‘count’ , ‘pattern-match’ , etc and help the users tell which one is best for which query and save their time from selecting which tool to be used.
-I’m using the flight data set called ‘data expo 09’
-I’m setting up a hive, spark environment in ITversity labs CREDENTIALS : Username: apandit7 Password: Ik0i0a6ti4aenguezei2Chie3Eupie0d
-It has around 400 GB of ram and it just cost me just around 29$.
+* We want to check the run time of queries like ’like’ ,  ‘groupby’ ,’orderby’ , ‘count’ , ‘pattern-match’ , etc and help the users tell which one is best for which query and save their time from selecting which tool to be used.
+* I’m using the flight data set  called ‘data expo 09’
+* I’m setting up a hive, spark environment in ITversity labs 
+CREDENTIALS :
+Username: apandit7
+Password : Ik0i0a6ti4aenguezei2Chie3Eupie0d 
+* It has around 400 GB of ram and it just cost me just around 29$.
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/1.ITversity.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/2.ITversity%20console.png)
 
+* I have runned the like query in Hive , Hive with Tez, SparkDataFrame , SparkSQL.
+Query : select * from df where Origin like "I%"
 
-I have run the like query in Hive, Hive with Tez, SparkDataFrame, SparkSQL. Query: select * from df where Origin like "I%"
+* I have run these queries approximately around 100 times to get accurate average runtime value. Its difficult to take the screenshots of all the 100 executions so i have mentioned only few here.
 
-I have run these queries approximately around 100 times to get accurate average runtime value. It's difficult to take the screenshots of all the 100 executions so I have mentioned only a few here.
+# Running queries in HIVE environment 
 
-Running queries in HIVE environment
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/3.%20Hive%20database.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/4.like%20query%20hive.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/5.%20like%20query%20hive%20.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/6.%20hive%20like.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/7.%20hive%20like.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/8.%20hive%20like.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/7.1%20hive%20like.png)
 
+# RUNNING QUERIES IN HIVE using TEZ ENGINE 
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/9.%20set%20tez%20envirnment.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/10.%20TEZ.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/11.%20hive%20like%20tez.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/12%20.%20hive%20like%20tez.png)
 
+# RUNNING QUERIES USING SPARK SQL
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/spark%20like%20.png)
 
-RUNNING QUERIES IN HIVE using TEZ ENGINE
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/13.%20sparksql.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/14%20.%20spark%20submit%20cmd.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/15%20.%20running%20spark%20submit%20cmd.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/16.%20spark%20submit%20op.png)
 
+# Running queries in SparkDF
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/Spark%20DF/3.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/Spark%20DF/4.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/Spark%20DF/5.png)
 
-RUNNING QUERIES USING SPARK DATAFRAME
-
-
-
-
-
-
-
-
-
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/Spark%20DF/6.png)
 
 References :
+ 
+You can view my work in [https://labs.itversity.com/user/lab](https://labs.itversity.com/user/lab) using my credentails mentioned above 
 
-You can view my work in https://labs.itversity.com/user/lab using my credentails mentioned above
-
-My directory spark : cloudproj/spark my hive databse : cloud_flight_data
+My directory spark : cloudproj/spark
+my hive databse : cloud_flight_data
