@@ -31,7 +31,7 @@ Password : Ik0i0a6ti4aenguezei2Chie3Eupie0d
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/2.ITversity%20console.png)
 
-* I have runned the like query in Hive , Hive with Tez, SparkDataFrame , SparkSQL.
+* I have runned the like query in Hive , Spark SQL as of now
 Query : select * from df where Origin like "I%"
 
 * I have run these queries approximately around 100 times to get accurate average runtime value. Its difficult to take the screenshots of all the 100 executions so i have mentioned only few here.
@@ -52,17 +52,8 @@ Query : select * from df where Origin like "I%"
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/7.1%20hive%20like.png)
 
-# RUNNING QUERIES IN HIVE using TEZ ENGINE 
 
-![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/9.%20set%20tez%20envirnment.png)
-
-![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/10.%20TEZ.png)
-
-![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/11.%20hive%20like%20tez.png)
-
-![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/12%20.%20hive%20like%20tez.png)
-
-# RUNNING QUERIES USING SPARK DATAFRAME
+# RUNNING QUERIES USING SPARK SQL
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/spark%20like%20.png)
 
