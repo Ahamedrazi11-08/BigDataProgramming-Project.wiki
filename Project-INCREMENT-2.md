@@ -31,10 +31,11 @@ Password : Ik0i0a6ti4aenguezei2Chie3Eupie0d
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/2.ITversity%20console.png)
 
-* I have runned the like query in Hive , Hive with Tez, SparkDataFrame , SparkSQL.
-Query : select * from df where Origin like "I%"
+* I have runned the Group-by, Order-by,Count, Patten-Match query in Hive , Hive with Tez , SparkSQL and SparkDataFrame.
 
 * I have run these queries approximately around 100 times to get accurate average runtime value. Its difficult to take the screenshots of all the 100 executions so i have mentioned only few here.
+
+* And I Just showed you the Pattern-Match Query in the wiki so that i Can the entire project in the Final Review.
 
 # Running queries in HIVE environment 
 
