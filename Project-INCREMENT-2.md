@@ -85,9 +85,24 @@ Password : Ik0i0a6ti4aenguezei2Chie3Eupie0d
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/Spark%20DF/6.png)
 
+We are using Plotly Dash  to visualize the outputs.
+
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/Spark%20DF/7.png)
+
+
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/Spark%20DF/8.png)
+
+I'm still learning dash will show the entire output by final submission.
+
+later we are gonna deploy dash page in Heroku server so that our Dynamic web server is available for everyone
+
 References :
+
+* https://www.youtube.com/watch?v=9VXrWKrNuoU
+
+* https://towardsdatascience.com/how-to-build-a-complex-reporting-dashboard-using-dash-and-plotl-4f4257c18a7f?gi=f482a77feaa5
  
-You can view my work in [https://labs.itversity.com/user/lab](https://labs.itversity.com/user/lab) using my credentails mentioned above 
+* You can view my work in [https://labs.itversity.com/user/lab](https://labs.itversity.com/user/lab) using my credentails mentioned above 
 
 My directory spark : cloudproj/spark
 my hive databse : cloud_flight_data
