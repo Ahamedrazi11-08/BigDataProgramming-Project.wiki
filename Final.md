@@ -85,6 +85,8 @@ Password : Ik0i0a6ti4aenguezei2Chie3Eupie0d
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/Spark%20DF/6.png)
 
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/avg%20.png)
+
 We are using Plotly Dash  to visualize the outputs.
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/Spark%20DF/7.png)
@@ -92,7 +94,7 @@ We are using Plotly Dash  to visualize the outputs.
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/Spark%20DF/8.png)
 
-I'm still learning dash will show the entire output by final submission.
+
 
 later we are gonna deploy dash page in Heroku server so that our Dynamic web server is available for everyone
 
@@ -102,6 +104,30 @@ later we are gonna deploy dash page in Heroku server so that our Dynamic web ser
 # Heroku : 
 
  Heroku is a cloud platform as a service (PaaS) supporting several programming languages. One of the first cloud platforms, Heroku has been in development since June 2007, when it supported only the Ruby programming language, but now supports Java, Node.js, Scala, Clojure, **Python**, PHP, and For this reason, Heroku is said to be a polyglot platform as it has features for a developer to build, run and scale applications in a similar manner across most languages. 
+
+### Output :
+
+i have created a python server using Dash and deployed it in hereko server.
+
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/1.png)
+
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/2.png)
+
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/3.png)
+
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/4.png)
+
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/5.png)
+
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/6.png)
+
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/7.png)
+
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/8.png)
+
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/9.png)
+
+![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/10.png)
 
 References :
 
