@@ -128,6 +128,13 @@ i have created a python server using Dash and deployed it in heruko server.
 
 Project Link : http://kkrv.herokuapp.com
 
+Responsibilities :
+
+Bhavaz Akula     : 40%
+Dinesh Kusam     : 20%
+Ahamed Raziuddin : 20%
+Alex Acsenvil    : 20%
+
 References :
 
 * https://www.youtube.com/watch?v=9VXrWKrNuoU
