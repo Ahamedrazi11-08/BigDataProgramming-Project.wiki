@@ -87,27 +87,24 @@ Password : Ik0i0a6ti4aenguezei2Chie3Eupie0d
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/avg%20.png)
 
-We are using Plotly Dash  to visualize the outputs.
-
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/Spark%20DF/7.png)
-
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project-/blob/master/Documentation/Spark%20DF/8.png)
 
-
-
-later we are gonna deploy dash page in Heroku server so that our Dynamic web server is available for everyone
+We are using Plotly Dash  to visualize the outputs.
+We  deployed dash in Heroku server so that our Dynamic web server is available for everyone
 
 # PLOTLY - DASH :
- Dash is Plotly's main product which is an open-source Python and R framework for building web-based analytic applications
+ 
+Dash is Plotly's main product which is an open-source Python and R framework for building web-based analytic applications
 
 # Heroku : 
 
- Heroku is a cloud platform as a service (PaaS) supporting several programming languages. One of the first cloud platforms, Heroku has been in development since June 2007, when it supported only the Ruby programming language, but now supports Java, Node.js, Scala, Clojure, **Python**, PHP, and For this reason, Heroku is said to be a polyglot platform as it has features for a developer to build, run and scale applications in a similar manner across most languages. 
+Heroku is a cloud platform as a service (PaaS) supporting several programming languages. One of the first cloud platforms, Heroku has been in development since June 2007, when it supported only the Ruby programming language, but now supports Java, Node.js, Scala, Clojure, **Python**, PHP, and For this reason, Heroku is said to be a polyglot platform as it has features for a developer to build, run and scale applications in a similar manner across most languages. 
 
 ### Output :
 
-i have created a python server using Dash and deployed it in hereko server.
+i have created a python server using Dash and deployed it in heruko server.
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/1.png)
 
@@ -128,6 +125,8 @@ i have created a python server using Dash and deployed it in hereko server.
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/9.png)
 
 ![](https://github.com/Ahamedrazi11-08/BigDataProgramming-Project/blob/master/Documentation/Final/10.png)
+
+Project Link : http://kkrv.herokuapp.com
 
 References :
 
