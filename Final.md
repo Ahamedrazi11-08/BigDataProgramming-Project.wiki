@@ -134,7 +134,7 @@ Responsibilities :
 * Bhavaz Akula     : 40%
 * Dinesh Kusam     : 20%
 * Ahamed Raziuddin : 20%
-> Alex Acsenvil    : 20%
+* Alex Acsenvil    : 20%
 
 References :
 
