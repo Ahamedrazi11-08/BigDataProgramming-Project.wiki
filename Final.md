@@ -1,4 +1,4 @@
-# AIM : Running queries in Itversity Cloud on different big data tools (HIve-MR, Hive-Tez,SparkSQL,SparkDF) and comparing the runtimes of the queries and visaulizing them in clearly.
+# AIM : Running queries in Itversity Cloud on different big data tools (HIve-MR, Hive-Tez,SparkSQL,SparkDF) and comparing the runtimes of the queries and visualizing them in clearly.
 
 TEAM # 2
 
