@@ -131,10 +131,11 @@ Project Link : http://kkrv.herokuapp.com
 Responsibilities :
 
 
-* Bhavaz Akula     : 40%
-* Dinesh Kusam     : 20%
-* Ahamed Raziuddin : 20%
-* Alex Acsenvil    : 20%
+* Bhavaz Akula     : ITversity setup, Tez queries execution, Dash server setup and code in dash, deployment in 
+                     heroku app, visualization and documentation. 
+* Dinesh Kusam     : Hive Maprreduce queries execution 
+* Ahamed Raziuddin : Spark Dataframe queries execution 
+* Alex Acsenvil    : Spark SQL queries execution 
 
 References :
 
